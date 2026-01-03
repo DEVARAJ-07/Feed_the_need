@@ -1,0 +1,18 @@
+{% extends "base.html" %}
+{% block content %}
+<div class="form-container">
+    <h2>Payment Gateway</h2>
+    <div class="billing-details">
+        <p>Total Amount: ₹0 (Free Service)</p>
+        <p>Thank you for using our community service!</p>
+    </div>
+    <div class="donation-option">
+        <h3>Optional: Support Our Cause</h3>
+        <form method="POST" action="/process_donation">
+            <label>Donation Amount (₹)</label>
+            <input type="number" name="amount" min="10">
+            <button type="submit">Make Donation</button>
+        </form>
+    </div>
+</div>
+{% endblock %}

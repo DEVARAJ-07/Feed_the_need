@@ -1,0 +1,28 @@
+{% extends "base.html" %}
+{% block content %}
+<div class="form-container">
+    <h2>Place Food Order</h2>
+    <form method="POST" action="/submit_order">
+        <label>Full Name</label>
+        <input type="text" name="name" required>
+
+        <label>Contact Number</label>
+        <input type="tel" name="phone" required>
+
+        <label>Delivery Address</label>
+        <textarea name="address" required></textarea>
+
+        <label>Food Quantity</label>
+        <select name="quantity">
+            <option value="1-5">1-5 people</option>
+            <option value="5-10">5-10 people</option>
+            <option value="10-20">10-20 people</option>
+        </select>
+
+        <label>Preferred Time</label>
+        <input type="datetime-local" name="time" required>
+
+        <button type="submit">Place Order</button>
+    </form>
+</div>
+{% endblock %}

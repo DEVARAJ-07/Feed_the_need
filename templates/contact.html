@@ -1,0 +1,25 @@
+{% extends "base.html" %}
+{% block content %}
+<div class="form-container">
+    <h2>Contact Our Team</h2>
+    <form method="POST" action="/submit_contact">
+        <label>Name</label>
+        <input type="text" name="name" required>
+
+        <label>Email</label>
+        <input type="email" name="email" required>
+
+        <label>Message</label>
+        <textarea name="message" rows="5" required></textarea>
+
+        <button type="submit">Send Message</button>
+    </form>
+</div>
+
+<div class="contact-info">
+    <h3>📞 24/7 Helpline</h3>
+    <p>Call us: 1800-123-4567</p>
+    <h3>📌 Office Address</h3>
+    <p>123 Food Care Avenue, Hunger City, HC 560001</p>
+</div>
+{% endblock %}
